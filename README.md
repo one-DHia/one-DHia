@@ -1,17 +1,17 @@
-<h1 align="center">Hi 👋, I'm Dhia</h1>
+<h1 align="center">Hi 🦦 , I'm Dhia</h1>
 <h3 align="center">A passionate fullstack dev from france</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=one-dhia&label=Profile%20views&color=0e75b6&style=flat" alt="one-dhia" /> </p>
 
-- 🔭 I’m currently working on [Menufid](https://menufid.vercel.app/)
+- 🔭 I’m currently working on [Menufid]((https://www.menufid.site/))
 
-- 🌱 I’m currently learning **AI , machine learning**
+- 🌱 I’m currently learning **AI , machine learning,**
 
-- 👨‍💻 All of my projects are available at [https://portofolio-xi-five-46.vercel.app/](https://portofolio-xi-five-46.vercel.app/)
+- 👨‍💻 All of my projects are available at https://www.dhianb.site/((https://www.dhianb.site/))
 
 - 📫 How to reach me **nouibetdhia@gmail.com**
 
-- ⚡ Fun fact **i think im funny**
+- ⚡ Fun fact **i think im CHILL **
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
