@@ -1,0 +1,87 @@
+<svg width="860" height="250" viewBox="0 0 860 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="860" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="border-grad" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00ff88"/>
+      <stop offset="50%" stop-color="#ff2a4b"/>
+      <stop offset="100%" stop-color="#00ff88"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 14px; }
+      .title { font-family: 'SFMono-Regular', Consolas, Menlo, monospace; font-size: 12px; fill: #9ca3af; }
+      .prompt { fill: #00ff88; font-weight: 700; }
+      .cmd { fill: #f9fafb; font-weight: 600; }
+      .key { fill: #ff2a4b; font-weight: 600; }
+      .val { fill: #e5e7eb; }
+      .accent { fill: #00ff88; }
+      .muted { fill: #6b7280; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes pulseBorder { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
+      .cursor { animation: blink 1s infinite; fill: #00ff88; }
+      .glow-border { animation: pulseBorder 3s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Terminal Container -->
+  <rect x="2" y="2" width="856" height="246" rx="14" fill="url(#bg-grad)" stroke="url(#border-grad)" stroke-width="2" class="glow-border"/>
+
+  <!-- Top Bar -->
+  <path d="M2 16C2 8.26801 8.26801 2 16 2H844C851.732 2 858 8.26801 858 16V38H2V16Z" fill="#161b22"/>
+  <line x1="2" y1="38" x2="858" y2="38" stroke="#1f2937" stroke-width="1"/>
+
+  <!-- Window Dots -->
+  <circle cx="24" cy="20" r="6" fill="#ff2a4b"/>
+  <circle cx="44" cy="20" r="6" fill="#f59e0b"/>
+  <circle cx="64" cy="20" r="6" fill="#00ff88"/>
+
+  <!-- Window Title -->
+  <text x="430" y="24" text-anchor="middle" class="title">dhia@france — zsh — ~/about</text>
+
+  <!-- Command Prompt -->
+  <text x="26" y="70" class="mono">
+    <tspan class="prompt">➜</tspan>
+    <tspan class="muted"> ~/dhia </tspan>
+    <tspan class="cmd">cat profile.info</tspan>
+  </text>
+
+  <!-- Profile Lines -->
+  <text x="26" y="102" class="mono">
+    <tspan class="key">ROLE      </tspan>
+    <tspan class="muted">:: </tspan>
+    <tspan class="val">Fullstack Developer</tspan>
+    <tspan class="muted">  |  </tspan>
+    <tspan class="accent">France 🇫🇷</tspan>
+  </text>
+
+  <text x="26" y="130" class="mono">
+    <tspan class="key">BUILDING  </tspan>
+    <tspan class="muted">:: </tspan>
+    <tspan class="accent">Menufid</tspan>
+    <tspan class="muted"> (menufid.site)</tspan>
+  </text>
+
+  <text x="26" y="158" class="mono">
+    <tspan class="key">LEARNING  </tspan>
+    <tspan class="muted">:: </tspan>
+    <tspan class="val">AI &amp; Machine Learning</tspan>
+  </text>
+
+  <text x="26" y="186" class="mono">
+    <tspan class="key">PORTFOLIO </tspan>
+    <tspan class="muted">:: </tspan>
+    <tspan class="accent">dhianb.site</tspan>
+    <tspan class="muted">  |  </tspan>
+    <tspan class="val">Vibe: Chill 🦦</tspan>
+  </text>
+
+  <!-- Bottom Active Prompt with Blinking Cursor -->
+  <text x="26" y="222" class="mono">
+    <tspan class="prompt">➜</tspan>
+    <tspan class="muted"> ~/dhia </tspan>
+    <tspan class="cmd">ready_to_build</tspan>
+  </text>
+  <rect x="234" y="209" width="9" height="16" rx="1.5" class="cursor"/>
+</svg>

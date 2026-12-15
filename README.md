@@ -28,16 +28,9 @@
 
 ## ⚡ About Me
 
-```ts
-const dhia = {
-  location: "France 🇫🇷",
-  role: "Fullstack Developer",
-  currentlyBuilding: "Menufid (https://www.menufid.site/)",
-  currentlyLearning: ["AI", "Machine Learning"],
-  portfolio: "https://www.dhianb.site/",
-  vibe: "I think I'm CHILL 🦦",
-};
-```
+<p align="center">
+  <img src="./assets/about-terminal.svg" width="100%" alt="About Dhia Terminal" />
+</p>
 
 - 🔭 Currently working on **[Menufid](https://www.menufid.site/)**
 - 🌱 Currently diving into **AI & Machine Learning**
