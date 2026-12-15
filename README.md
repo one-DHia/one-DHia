@@ -1,27 +1,166 @@
-<h1 align="center">Hi 🦦 , I'm Dhia</h1>
-<h3 align="center">A passionate fullstack dev from france</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=one-dhia&label=Profile%20views&color=0e75b6&style=flat" alt="one-dhia" /> </p>
-
-- 🔭 I’m currently working on [Menufid]((https://www.menufid.site/))
-
-- 🌱 I’m currently learning **AI , machine learning,**
-
-- 👨‍💻 All of my projects are available at https://www.dhianb.site/((https://www.dhianb.site/))
-
-- 📫 How to reach me **nouibetdhia@gmail.com**
-
-- ⚡ Fun fact **i think im CHILL **
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/dhia.nb" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="dhia.nb" height="30" width="40" /></a>
+<!-- Discord-Style Animated Hero Banner -->
+<p align="center">
+  <img src="./assets/zoro-banner.gif" width="100%" alt="Dhia — Zoro Animated Banner" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+<!-- Animated Typing Tagline -->
+<p align="center">
+  <a href="https://www.dhianb.site/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00FF88&center=true&vCenter=true&multiline=false&repeat=true&width=650&height=45&lines=Hi+%F0%9F%A6%A6+I'm+Dhia+%E2%80%94+Fullstack+Dev+from+France;Building+Menufid+%F0%9F%9A%80;Exploring+AI+%26+Machine+Learning+%F0%9F%A7%A0;Chill+vibes%2C+sharp+code+%E2%9A%94%EF%B8%8F" alt="Typing SVG" />
+  </a>
+</p>
 
-<h3 align="left">Support:</h3>
-<p><a href="https://ko-fi.com/nbdhia"> <img align="left" src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="50" width="210" alt="nbdhia" /></a></p><br><br>
+<!-- Quick Badges -->
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=one-dhia&show_icons=true&locale=en" alt="one-dhia" /></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=one-dhia&label=PROFILE+VIEWS&color=00b86b&style=for-the-badge" alt="Profile views" />
+  <a href="https://www.dhianb.site/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/PORTFOLIO-dhianb.site-0d1117?style=for-the-badge&logo=vercel&logoColor=00ff88" alt="Portfolio" />
+  </a>
+  <a href="https://www.menufid.site/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/CURRENT_PROJECT-Menufid-0d1117?style=for-the-badge&logo=rocket&logoColor=ff2a4b" alt="Menufid" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="divider" />
+</p>
+
+## ⚡ About Me
+
+```ts
+const dhia = {
+  location: "France 🇫🇷",
+  role: "Fullstack Developer",
+  currentlyBuilding: "Menufid (https://www.menufid.site/)",
+  currentlyLearning: ["AI", "Machine Learning"],
+  portfolio: "https://www.dhianb.site/",
+  vibe: "I think I'm CHILL 🦦",
+};
+```
+
+- 🔭 Currently working on **[Menufid](https://www.menufid.site/)**
+- 🌱 Currently diving into **AI & Machine Learning**
+- 👨‍💻 Check out all my work at **[dhianb.site](https://www.dhianb.site/)**
+- 📫 Reach me at **[nouibetdhia@gmail.com](mailto:nouibetdhia@gmail.com)**
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="divider" />
+</p>
+
+## 🚀 Featured Projects
+
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <h3 align="center">🍽️ Menufid</h3>
+        <p align="center">
+          Modern web platform currently in active development — built with a focus on speed, clean UX, and scalability.
+        </p>
+        <p align="center">
+          <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=00ff88" alt="TypeScript" />
+          <img src="https://img.shields.io/badge/React-0d1117?style=flat-square&logo=react&logoColor=00ff88" alt="React" />
+          <img src="https://img.shields.io/badge/Node.js-0d1117?style=flat-square&logo=nodedotjs&logoColor=00ff88" alt="Node.js" />
+          <img src="https://img.shields.io/badge/Tailwind-0d1117?style=flat-square&logo=tailwindcss&logoColor=00ff88" alt="Tailwind" />
+        </p>
+        <p align="center">
+          <a href="https://www.menufid.site/" target="_blank" rel="noreferrer">
+            <img src="https://img.shields.io/badge/Visit_Menufid-00ff88?style=for-the-badge&logo=rocket&logoColor=0d1117" alt="Visit Menufid" />
+          </a>
+        </p>
+      </td>
+      <td width="50%" valign="top">
+        <h3 align="center">🌐 Portfolio — dhianb.site</h3>
+        <p align="center">
+          My personal developer portfolio showcasing fullstack apps, mobile builds, and AI / Machine Learning experiments.
+        </p>
+        <p align="center">
+          <img src="https://img.shields.io/badge/Fullstack-0d1117?style=flat-square&logo=vercel&logoColor=ff2a4b" alt="Fullstack" />
+          <img src="https://img.shields.io/badge/UI%2FUX-0d1117?style=flat-square&logo=figma&logoColor=ff2a4b" alt="UI/UX" />
+          <img src="https://img.shields.io/badge/AI_%26_ML-0d1117?style=flat-square&logo=python&logoColor=ff2a4b" alt="AI and ML" />
+        </p>
+        <p align="center">
+          <a href="https://www.dhianb.site/" target="_blank" rel="noreferrer">
+            <img src="https://img.shields.io/badge/Explore_Portfolio-ff2a4b?style=for-the-badge&logo=googlechrome&logoColor=ffffff" alt="Explore Portfolio" />
+          </a>
+        </p>
+      </td>
+    </tr>
+  </table>
+</div>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="divider" />
+</p>
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vue,tailwind&theme=dark" alt="Frontend" /> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,android,swift,react&theme=dark" alt="Mobile" /> |
+| **Backend & Languages** | <img src="https://skillicons.dev/icons?i=nodejs,python,java,cpp,cs&theme=dark" alt="Backend" /> |
+| **Databases & Tools** | <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git,figma&theme=dark" alt="Databases and Tools" /> |
+
+</div>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="divider" />
+</p>
+
+## 📊 GitHub Activity
+
+<!-- Animated Contribution Snake (auto-generated by .github/workflows/snake.yml) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/one-DHia/one-DHia/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/one-DHia/one-DHia/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/one-DHia/one-DHia/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</p>
+
+<!-- GitHub Trophies -->
+<p align="center">
+  <a href="https://github.com/one-DHia">
+    <img src="https://github-profile-trophy.vercel.app/?username=one-dhia&theme=matrix&no-frame=true&no-bg=true&margin-w=10&column=6" width="95%" alt="GitHub Trophies" />
+  </a>
+</p>
+
+<!-- Streak Stats -->
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=one-dhia&theme=dark&hide_border=true&background=0D1117&ring=00FF88&fire=FF2A4B&currStreakLabel=00FF88" alt="GitHub Streak" />
+</p>
+
+<!-- Activity Graph -->
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=one-dhia&bg_color=0d1117&color=00ff88&line=00ff88&point=ff2a4b&area=true&area_color=064e3b&hide_border=true" width="95%" alt="Activity Graph" />
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" width="100%" alt="divider" />
+</p>
+
+## 🤝 Connect & Support
+
+<p align="center">
+  <a href="https://www.dhianb.site/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00ff88" alt="Portfolio" />
+  </a>
+  <a href="https://instagram.com/dhia.nb" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=ff2a4b" alt="Instagram" />
+  </a>
+  <a href="mailto:nouibetdhia@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff88" alt="Email" />
+  </a>
+  <a href="https://ko-fi.com/nbdhia" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Support_on_Ko--fi-0d1117?style=for-the-badge&logo=kofi&logoColor=ff2a4b" alt="Ko-fi" />
+  </a>
+</p>
+
+<!-- Animated Waving Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff88,50:064e3b,100:0d1117&height=110&section=footer" width="100%" alt="Footer" />
+</p>
